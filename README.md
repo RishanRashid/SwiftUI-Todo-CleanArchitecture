@@ -136,7 +136,7 @@ TodoApp
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/TodoApp.git
+git@github.com:RishanRashid/SwiftUI-Todo-CleanArchitecture.git
 ```
 
 ---
@@ -230,18 +230,6 @@ User-friendly alerts are displayed whenever an operation fails.
 - Protocol-Oriented Programming
 - Unidirectional Data Flow
 - Single Source of Truth
-
----
-
-# 📈 Future Improvements
-
-- User Authentication
-- Offline Caching
-- Search & Filter
-- Due Dates
-- Notifications
-- Unit Tests
-- Dark Mode Enhancements
 
 ---
 
