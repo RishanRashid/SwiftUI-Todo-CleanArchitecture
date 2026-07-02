@@ -1,0 +1,29 @@
+//
+//  TodoApp.swift
+//  Todo
+//
+//  Created by Rishan-Scalgo on 02/07/26.
+//
+
+import SwiftUI
+
+#if canImport(FirebaseCore)
+import FirebaseCore
+#endif
+
+@main
+struct TodoApp: App {
+    init() {
+        #if canImport(FirebaseCore)
+        if FirebaseApp.app() == nil {
+            FirebaseApp.configure()
+        }
+        #endif
+    }
+
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
